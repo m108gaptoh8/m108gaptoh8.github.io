@@ -1,0 +1,1013 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>男ton志_男士型格穿搭指南_男士护肤与生活方式</title>
+<meta name="description" content="男ton志是面向都市男性的型格生活方式品牌，提供男士穿搭指南、护肤建议、健身节奏与配饰搭配，帮助你建立清晰稳定的个人风格。">
+<meta name="keywords" content="男ton志,男士穿搭,男士护肤,男士生活方式,型格穿搭,男士配饰,男士健身">
+<meta name="theme-color" content="#1f5f5b">
+<meta property="og:title" content="男ton志_男士型格穿搭指南_男士护肤与生活方式">
+<meta property="og:description" content="男ton志是面向都市男性的型格生活方式品牌，提供男士穿搭指南、护肤建议、健身节奏与配饰搭配。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.nantonzhi.example/">
+<style>
+:root{
+  --brand:#1f5f5b;
+  --brand-dark:#143f3c;
+  --brand-light:#3f8a83;
+  --accent:#c97b4a;
+  --accent-soft:#f0dfd2;
+  --ink:#1c2a2a;
+  --ink-2:#3f4e4d;
+  --muted:#6b7a79;
+  --line:#dce6e4;
+  --bg:#f4f8f7;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 12px 30px rgba(20,63,60,.10);
+  --shadow-hover:0 18px 42px rgba(20,63,60,.18);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input,textarea{font:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.skip{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.7rem 1.2rem;border-radius:0 0 10px 0;z-index:200;
+}
+.skip:focus{left:0}
+
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(244,248,247,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.75rem 0;
+}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.06em;
+  color:var(--brand);
+  display:flex;align-items:center;gap:.45rem;
+  white-space:nowrap;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700;
+  letter-spacing:0;
+}
+.nav-toggle{
+  margin-left:auto;display:none;
+  background:var(--card);border:1px solid var(--line);
+  border-radius:12px;padding:.5rem .8rem;color:var(--brand-dark);
+}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  list-style:none;display:flex;gap:.35rem;margin:0;padding:0;flex-wrap:wrap;
+}
+.main-nav a{
+  display:block;padding:.45rem .85rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);transition:.2s;
+}
+.main-nav a:hover{background:var(--brand);color:#fff}
+.main-nav a.is-active{background:var(--accent-soft);color:var(--brand-dark);font-weight:600}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%,rgba(63,138,131,.35),transparent 60%),
+    linear-gradient(160deg,#143f3c 0%,#1f5f5b 55%,#2b746d 100%);
+  color:#eef7f6;
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(3rem,8vw,5.6rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -55% 40%;
+  height:420px;border-radius:50%;
+  background:radial-gradient(circle at 50% 50%,rgba(201,123,74,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.6rem,4vw,3.2rem);
+  align-items:center;position:relative;z-index:2;
+}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:.35rem .8rem;border-radius:999px;color:#d8efec;
+}
+.hero h1{
+  font-size:clamp(1.9rem,4.6vw,3.1rem);
+  line-height:1.25;margin:.9rem 0 .8rem;font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#f3c9a4}
+.hero p{color:#c9e3e0;max-width:44ch;font-size:1.02rem;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:600;
+  border:1px solid transparent;transition:.22s;font-size:.95rem;
+}
+.btn-primary{background:var(--accent);color:#22150d;box-shadow:0 10px 24px rgba(201,123,74,.35)}
+.btn-primary:hover{background:#dd8c5c;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.08);color:#eef7f6;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.18);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.8rem;margin-top:2rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#a9c9c5;letter-spacing:.04em}
+
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:24px;box-shadow:0 26px 60px rgba(0,0,0,.35);
+  aspect-ratio:4/4.4;object-fit:cover;width:100%;
+}
+.hero-badge{
+  position:absolute;left:-6%;bottom:8%;
+  background:rgba(255,255,255,.95);color:var(--ink);
+  border-radius:16px;padding:.85rem 1.1rem;box-shadow:var(--shadow);
+  max-width:220px;font-size:.82rem;line-height:1.5;
+}
+.hero-badge b{display:block;color:var(--brand);font-size:.95rem;margin-bottom:.2rem}
+
+/* section base */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .eyebrow{
+  color:var(--brand-light);font-weight:700;font-size:.82rem;
+  letter-spacing:.18em;text-transform:uppercase;margin:0 0 .5rem;
+}
+.section-head h2{
+  font-size:clamp(1.45rem,3vw,2.05rem);margin:0 0 .6rem;line-height:1.35;
+  color:var(--brand-dark);
+}
+.section-head p{color:var(--muted);margin:0;font-size:.98rem}
+
+/* filter bar */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.6rem;
+}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.45rem 1.05rem;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.is-on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.5rem;
+  background:var(--card);border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .45rem .35rem .95rem;min-width:220px;flex:1 1 220px;max-width:330px;
+}
+.search-box input{
+  border:0;background:transparent;outline:none;flex:1;color:var(--ink);
+  font-size:.92rem;padding:.2rem 0;
+}
+.search-box button{
+  border:0;background:var(--brand);color:#fff;border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;
+}
+.search-box button:hover{background:var(--brand-dark)}
+
+/* style cards */
+.cards{
+  display:grid;gap:1.2rem;
+  grid-template-columns:repeat(auto-fit,minmax(255px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);border-color:#c6dedb}
+.card-img{position:relative;overflow:hidden;aspect-ratio:16/10;background:#dfecea}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-img img{transform:scale(1.06)}
+.card-cat{
+  position:absolute;left:.8rem;top:.8rem;
+  background:rgba(20,63,60,.86);color:#eaf5f4;font-size:.74rem;
+  padding:.25rem .65rem;border-radius:999px;letter-spacing:.05em;
+}
+.card-body{padding:1.1rem 1.15rem 1.25rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;line-height:1.45;color:var(--brand-dark)}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem;line-height:1.68}
+.card-meta{
+  display:flex;align-items:center;gap:.8rem;margin-top:auto;
+  padding-top:.8rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--muted);
+}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);
+  background:#fbfdfd;border-radius:999px;padding:.28rem .68rem;font-size:.8rem;
+  color:var(--ink-2);transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand-light);color:var(--brand)}
+.icon-btn.liked{background:#fdeee5;border-color:#e9b995;color:#a4542a;font-weight:600}
+.icon-btn.saved{background:#e6f2f0;border-color:#a9cfc9;color:var(--brand-dark);font-weight:600}
+.copy-link{margin-left:auto;border:0;background:transparent;color:var(--brand-light);font-size:.8rem;padding:.2rem .1rem}
+.copy-link:hover{color:var(--accent);text-decoration:underline}
+
+/* about */
+.about{background:linear-gradient(180deg,#ffffff 0%,#eef5f4 100%)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+.about-text h2{font-size:clamp(1.45rem,3vw,2rem);color:var(--brand-dark);margin:0 0 1rem;line-height:1.35}
+.about-text p{color:var(--ink-2);font-size:.98rem}
+.about-points{list-style:none;padding:0;margin:1.4rem 0 0;display:grid;gap:.75rem}
+.about-points li{
+  display:flex;gap:.7rem;align-items:flex-start;background:#fff;
+  border:1px solid var(--line);border-radius:14px;padding:.8rem .95rem;font-size:.92rem;
+}
+.about-points span{
+  flex:0 0 auto;width:24px;height:24px;border-radius:8px;background:var(--brand);
+  color:#fff;display:grid;place-items:center;font-size:.78rem;font-weight:700;
+}
+
+/* routine timeline */
+.timeline{position:relative;display:grid;gap:1.1rem}
+.step{
+  display:grid;grid-template-columns:auto 1fr;gap:1.1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.2rem;
+  transition:.25s;
+}
+.step:hover{box-shadow:var(--shadow);transform:translateX(4px);border-color:#bfdbd7}
+.step-num{
+  width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));color:#fff;
+  font-weight:800;font-size:1.05rem;
+}
+.step h3{margin:.1rem 0 .35rem;font-size:1.02rem;color:var(--brand-dark)}
+.step p{margin:0;color:var(--muted);font-size:.92rem}
+
+/* data / feature strip */
+.strip{
+  background:var(--brand-dark);color:#dcefee;border-radius:24px;
+  padding:clamp(1.8rem,4vw,2.8rem);display:grid;gap:1.6rem;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+}
+.strip-item h3{color:#fff;margin:.4rem 0 .35rem;font-size:1.15rem}
+.strip-item p{margin:0;color:#a9c9c5;font-size:.9rem}
+.strip-num{font-size:2rem;font-weight:800;color:var(--accent);letter-spacing:.02em}
+
+/* article expand */
+.articles{display:grid;grid-template-columns:1.15fr .85fr;gap:1.2rem}
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.3rem 1.35rem;
+  transition:.25s;
+}
+.article-card:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
+.article-card h3{margin:.2rem 0 .5rem;font-size:1.05rem;color:var(--brand-dark);line-height:1.5}
+.article-card .kicker{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.08em}
+.article-card p{color:var(--muted);font-size:.92rem;margin:0}
+.article-card .more{
+  display:inline-block;margin-top:.8rem;color:var(--brand);font-weight:600;font-size:.9rem;
+  border-bottom:1px solid transparent;transition:.2s;
+}
+.article-card .more:hover{border-color:var(--brand)}
+.side-list{display:grid;gap:1.2rem}
+.small-card{
+  display:flex;gap:.9rem;background:var(--card);border:1px solid var(--line);
+  border-radius:16px;padding:.9rem;transition:.22s;
+}
+.small-card:hover{box-shadow:var(--shadow);border-color:#c6dedb}
+.small-card img{
+  width:84px;height:84px;object-fit:cover;border-radius:12px;flex:0 0 auto;
+}
+.small-card h4{margin:0 0 .3rem;font-size:.95rem;color:var(--brand-dark);line-height:1.45}
+.small-card p{margin:0;font-size:.82rem;color:var(--muted);line-height:1.55}
+
+/* FAQ */
+.faq{max-width:840px;margin-inline:auto}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:14px;
+  padding:.9rem 1.1rem;margin-bottom:.75rem;transition:.2s;
+}
+.faq details[open]{border-color:#a9cfc9;box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:600;color:var(--brand-dark);font-size:.98rem;
+  list-style:none;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.2rem;color:var(--brand-light);flex:0 0 auto;transition:.2s;
+}
+.faq details[open] summary::after{content:"–";color:var(--accent)}
+.faq p{margin:.7rem 0 0;color:var(--muted);font-size:.92rem}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#1f5f5b,#2f7f77 55%,#c97b4a 130%);
+  color:#eaf7f5;border-radius:24px;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.8rem;align-items:center;
+}
+.cta h2{margin:.4rem 0 .7rem;font-size:clamp(1.4rem,3vw,2rem);color:#fff}
+.cta p{margin:0;color:#cfe6e3;font-size:.96rem}
+.cta-form{display:flex;flex-direction:column;gap:.7rem}
+.cta-form input{
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.1);
+  color:#fff;border-radius:12px;padding:.8rem 1rem;font-size:.92rem;
+}
+.cta-form input::placeholder{color:#b6d3d0}
+.cta-form button{
+  border:0;background:var(--accent);color:#22150d;font-weight:700;
+  border-radius:12px;padding:.85rem 1rem;font-size:.95rem;transition:.2s;
+}
+.cta-form button:hover{background:#e5925f;transform:translateY(-2px)}
+.form-note{font-size:.78rem;color:#b6d3d0;margin:0}
+
+/* footer */
+.site-footer{
+  background:var(--brand-dark);color:#c4dedb;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{
+  display:grid;grid-template-columns:1.4fr .8fr .8fr 1fr;gap:1.8rem;
+  padding-bottom:1.6rem;border-bottom:1px solid rgba(255,255,255,.12);
+}
+.footer-grid h4{color:#fff;font-size:.95rem;margin:0 0 .8rem;letter-spacing:.04em}
+.footer-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.5rem;font-size:.88rem}
+.footer-grid a:hover{color:#f3c9a4}
+.footer-logo{font-size:1.2rem;font-weight:800;color:#fff;letter-spacing:.05em;margin-bottom:.6rem;display:block}
+.footer-desc{font-size:.88rem;color:#a4c2bf;margin:0;max-width:34ch}
+.footer-bottom{
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+  padding-top:1.2rem;font-size:.8rem;color:#8fb0ad;
+}
+
+/* floating */
+.to-top{
+  position:fixed;right:clamp(1rem,3vw,2rem);bottom:clamp(1rem,3vw,2rem);
+  width:46px;height:46px;border-radius:50%;border:0;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 26px rgba(20,63,60,.35);
+  display:grid;place-items:center;opacity:0;pointer-events:none;
+  transform:translateY(12px);transition:.28s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+.to-top:hover{background:var(--accent);color:#22150d}
+
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#eef7f6;padding:.72rem 1.3rem;
+  border-radius:999px;font-size:.88rem;box-shadow:0 14px 34px rgba(0,0,0,.28);
+  opacity:0;pointer-events:none;transition:.3s;z-index:150;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+.modal{
+  position:fixed;inset:0;z-index:200;display:none;
+  background:rgba(15,35,34,.55);backdrop-filter:blur(3px);
+  padding:1.2rem;overflow:auto;
+}
+.modal.open{display:grid;place-items:center}
+.modal-panel{
+  background:#fff;border-radius:20px;max-width:520px;width:100%;
+  padding:1.6rem 1.6rem 1.3rem;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  animation:pop .26s ease;
+}
+@keyframes pop{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}
+.modal-panel h3{margin:0 0 .8rem;color:var(--brand-dark);font-size:1.15rem}
+.modal-panel p{font-size:.92rem;color:var(--ink-2);margin:.4rem 0}
+.modal-close{
+  float:right;border:0;background:#f0f5f4;color:var(--ink-2);
+  width:32px;height:32px;border-radius:50%;font-size:1rem;line-height:1;
+}
+.modal-close:hover{background:var(--accent-soft);color:var(--brand-dark)}
+.modal-actions{display:flex;justify-content:flex-end;margin-top:1.1rem}
+.modal-actions .btn-primary{padding:.62rem 1.3rem;font-size:.9rem}
+
+.empty-hint{
+  grid-column:1/-1;text-align:center;color:var(--muted);font-size:.92rem;
+  padding:1.8rem;border:1px dashed var(--line);border-radius:16px;background:#fff;
+}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-visual{order:-1;max-width:520px}
+  .hero-visual img{aspect-ratio:16/10}
+  .hero-badge{left:auto;right:2%;bottom:-6%}
+  .about-grid{grid-template-columns:1fr}
+  .articles{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;padding:.6rem 5vw 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.1rem}
+  .main-nav a{padding:.7rem .9rem;border-radius:12px;font-size:.96rem}
+  .header-inner{position:relative}
+  .search-box{max-width:none;width:100%;margin-left:0;order:3;flex-basis:100%}
+  .filter-bar{gap:.5rem}
+  .search-box{order:9}
+  .cards{grid-template-columns:1fr}
+  .hero-stats{gap:1.2rem}
+  .hero-stats strong{font-size:1.25rem}
+  .step{grid-template-columns:1fr;gap:.7rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.3rem}
+  .footer-bottom{flex-direction:column;gap:.4rem}
+  .strip{border-radius:18px}
+  .cta{border-radius:18px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="男ton志 首页">
+      <span class="logo-mark" aria-hidden="true">男</span>男ton志
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#styles" class="is-active">型格穿搭</a></li>
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#routine">日常节奏</a></li>
+        <li><a href="#articles">观点专栏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入社群</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <span id="top"></span>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="hero-tag">男士型格生活方式</span>
+        <h1 id="hero-title">男ton志，让<em>男生穿搭</em>回到清晰、耐看、可持续</h1>
+        <p>男ton志是一个面向都市男性的型格生活方式品牌。我们相信风格不是堆叠潮流，而是把穿搭、护肤、体态与生活习惯整理成一套稳定可执行的日常系统。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#styles">浏览穿搭指南</a>
+          <a class="btn btn-ghost" href="#join">加入男士社群</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>120+</strong><span>穿搭专题</span></div>
+          <div><strong>38</strong><span>城市合作门店</span></div>
+          <div><strong>9.2万</strong><span>社群成员</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=900&q=80" alt="男ton志推荐的都市男士简约外套造型，暖色光照下的街拍穿搭" loading="eager">
+        <div class="hero-badge">
+          <b>本季主题：低饱和叠穿</b>
+          男ton志编辑部整理的通勤外套搭配思路，用一件有结构感的外套解决秋冬绝大多数场合。
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="styles" aria-labelledby="styles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Style &amp; Wardrobe</p>
+        <h2 id="styles-title">男士穿搭指南：按场景建立可复用的衣橱</h2>
+        <p>用标签筛选查看不同场景的男ton志穿搭方案。每个专题都给出材质、版型与配色建议，方便直接照做，而不是停留在概念层面。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="穿搭场景筛选">
+        <button class="chip is-on" data-filter="all">全部</button>
+        <button class="chip" data-filter="通勤">通勤</button>
+        <button class="chip" data-filter="休闲">休闲</button>
+        <button class="chip" data-filter="运动">运动</button>
+        <button class="chip" data-filter="约会">约会</button>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索穿搭专题</label>
+          <input id="searchInput" type="search" placeholder="搜索：羊毛、白T、通勤…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="通勤">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1516257984-b1b4d707412e?auto=format&fit=crop&w=800&q=80" alt="男ton志通勤造型：深蓝西装外套搭配白色亨利领T恤" loading="lazy">
+            <span class="card-cat">通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>一件西装外套的三种通勤穿法</h3>
+            <p>西装外套不必成套，搭配白T、针织衫与直筒长裤，即可在办公室里保持体面又不显拘谨。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="like-num">128</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="copy-link" type="button" data-title="一件西装外套的三种通勤穿法">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="休闲">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=800&q=80" alt="男ton志休闲造型：基础白T与蓝色直筒牛仔裤搭配" loading="lazy">
+            <span class="card-cat">休闲</span>
+          </div>
+          <div class="card-body">
+            <h3>白T恤选得好，休闲穿搭就成了一半</h3>
+            <p>克重、领口与肩线决定白T的质感。男ton志建议优先选择220克以上、罗纹加固领口的基础款。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="like-num">96</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="copy-link" type="button" data-title="白T恤选得好，休闲穿搭就成了一半">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="运动">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?auto=format&fit=crop&w=800&q=80" alt="男ton志运动穿搭：深色运动夹克与速干长裤的组合" loading="lazy">
+            <span class="card-cat">运动</span>
+          </div>
+          <div class="card-body">
+            <h3>运动风也能穿进城市：层次与比例的平衡</h3>
+            <p>把运动单品拆开搭配，保留一件主运动元素，其余用素色与简洁廓形中和，避免全身都在用力。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="like-num">74</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="copy-link" type="button" data-title="运动风也能穿进城市：层次与比例的平衡">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="约会">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1503341504253-dff4815485f1?auto=format&fit=crop&w=800&q=80" alt="男ton志约会造型：浅色针织衫搭配深色外套的近景" loading="lazy">
+            <span class="card-cat">约会</span>
+          </div>
+          <div class="card-body">
+            <h3>约会穿搭：把注意力放在质感而不是标志</h3>
+            <p>柔软针织、干净鞋面与合身肩线，是男ton志给出最稳妥的约会穿搭三要素，安静却让人记住。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="like-num">143</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="copy-link" type="button" data-title="约会穿搭：把注意力放在质感而不是标志">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="通勤">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1554568218-0f1715e72254?auto=format&fit=crop&w=800&q=80" alt="男ton志通勤穿搭：灰色大衣与黑色高领针织的叠穿" loading="lazy">
+            <span class="card-cat">通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>秋冬外套叠穿：三层法则与配色收敛</h3>
+            <p>内层轻、中层暖、外层挺，三层之间保持材质差异，颜色控制在同一色系内，整体会更利落。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="like-num">88</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="copy-link" type="button" data-title="秋冬外套叠穿：三层法则与配色收敛">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="休闲">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?auto=format&fit=crop&w=800&q=80" alt="男ton志周末休闲造型：卡其色工装裤与帆布鞋" loading="lazy">
+            <span class="card-cat">休闲</span>
+          </div>
+          <div class="card-body">
+            <h3>周末城市漫游：工装裤与帆布鞋的日常组合</h3>
+            <p>工装裤的口袋需要适度，过多装饰会显臃肿。搭配素色上衣与帆布鞋，轻松但不潦草。</p>
+            <div class="card-meta">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞">♡ <span class="like-num">69</span></button>
+              <button class="icon-btn save-btn" type="button" aria-pressed="false">收藏</button>
+              <button class="copy-link" type="button" data-title="周末城市漫游：工装裤与帆布鞋的日常组合">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint" hidden>没有找到匹配的男ton志专题，换个关键词试试，例如“外套”“白T”“通勤”。</p>
+    </div>
+  </section>
+
+  <section id="about" class="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=80" alt="男ton志造型陈列区，整齐挂放的男士外套与衬衫" loading="lazy">
+      <div class="about-text">
+        <p class="eyebrow" style="color:var(--brand-light);font-weight:700;font-size:.82rem;letter-spacing:.18em;margin:0 0 .5rem">About Nantonzhi</p>
+        <h2 id="about-title">男ton志在坚持一件朴素的事：让男性风格可被学习</h2>
+        <p>男ton志的编辑团队由造型师、面料买手与内容创作者组成。我们不追逐短期爆款，而是把每一季真正值得投入的单品拆解清楚：它为什么好看，适合什么体型，如何与已有衣橱协作。</p>
+        <p>从一件羊毛衫的克重，到一双皮鞋的鞋楦宽度，男ton志把细节讲透，让读者在购买前就做出更清醒的判断。这也是我们与其他男士时尚内容最大的不同。</p>
+        <ul class="about-points">
+          <li><span>1</span><div><strong>少而准的推荐逻辑</strong><br>每个专题只保留经过反复验证的单品与搭配思路。</div></li>
+          <li><span>2</span><div><strong>体型友好的版型建议</strong><br>针对偏瘦、偏壮与中等体型分别给出领型与长度参照。</div></li>
+          <li><span>3</span><div><strong>长期主义的消费观</strong><br>优先推荐耐穿面料与经典配色，减少无效购买。</div></li>
+          <li><span>4</span><div><strong>可落地的执行清单</strong><br>每个方案都配有购买顺序与预算区间，方便逐步完成。</div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="routine" aria-labelledby="routine-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Daily Ritual</p>
+        <h2 id="routine-title">男ton志的日常节奏：型格从护肤与体态开始</h2>
+        <p>穿搭只是外表的一层。男ton志把护肤、体态管理与衣橱整理串成一条稳定的日常流程，让状态与造型同步向上。</p>
+      </div>
+      <div class="timeline">
+        <div class="step">
+          <div class="step-num">01</div>
+          <div>
+            <h3>清晨清洁与保湿</h3>
+            <p>男士护肤不必复杂。男ton志建议用温和氨基酸洁面配合轻薄保湿乳，油性肌可在夏季加入控油精华，冬季则换成修护型面霜，维持皮肤屏障稳定。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">02</div>
+          <div>
+            <h3>十分钟体态热身</h3>
+            <p>圆肩与含胸会让再好的外套也失去线条。男ton志推荐每天十分钟的开肩与背部激活练习，配合靠墙站姿训练，让肩线自然打开。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">03</div>
+          <div>
+            <h3>出门前的衣橱检视</h3>
+            <p>按场景挑选当天造型，检查领口、袖口与鞋面三处细节。男ton志的经验是：这三处干净，整体就不会失败。</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">04</div>
+          <div>
+            <h3>晚间整理与养护</h3>
+            <p>外套悬挂通风、针织折叠存放、皮鞋刷灰上油。男ton志认为养护决定了单品能陪伴你三年还是三个月。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="strip" style="margin-top:2rem">
+        <div class="strip-item">
+          <span class="strip-num">7</span>
+          <h3>基础单品</h3>
+          <p>男ton志衣橱核心清单：白T、灰T、深色外套、直筒长裤、针织衫、皮鞋、帆布鞋。</p>
+        </div>
+        <div class="strip-item">
+          <span class="strip-num">3</span>
+          <h3>主色数量</h3>
+          <p>全身主色不超过三种，中性色打底，用一个偏暖色作为记忆点。</p>
+        </div>
+        <div class="strip-item">
+          <span class="strip-num">5</span>
+          <h3>分钟检查</h3>
+          <p>出门前用五分钟检查比例、褶皱与气味，细节决定镜头感与真实感。</p>
+        </div>
+        <div class="strip-item">
+          <span class="strip-num">1</span>
+          <h3>件主推单品</h3>
+          <p>每季只升级一件核心单品，男ton志主张用减法完成衣橱迭代。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="articles" aria-labelledby="articles-title">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Editorial</p>
+        <h2 id="articles-title">男ton志观点专栏：面料、配饰与男士生活方式</h2>
+        <p>编辑部每周更新的观察与解析，从材质选择到配饰搭配，帮助你把男ton志的方法论用到真实生活里。</p>
+      </div>
+      <div class="articles">
+        <div style="display:grid;gap:1.2rem">
+          <article class="article-card">
+            <span class="kicker">面料解析</span>
+            <h3>为什么男ton志总在看羊毛的支数与克重</h3>
+            <p>超细羊毛带来的柔软手感与挺括度之间存在平衡点。支数过高容易软塌，克重不足则难以形成轮廓。对多数都市男性来说，中等支数配合260克上下的针织，是兼顾保暖与形状的稳妥区间。男ton志在选品时会把耐磨测试与洗后形变一并纳入参考。</p>
+            <a class="more" href="#styles">查看相关穿搭专题 →</a>
+          </article>
+          <article class="article-card">
+            <span class="kicker">配饰搭配</span>
+            <h3>表带、眼镜与包袋：男性配饰的克制美学</h3>
+            <p>配饰数量控制在两件以内，男ton志认为这是提升质感最安全的方式。金属表带适合正式场合，皮革表带更贴近日常通勤；细框眼镜能弱化面部线条的硬度，包袋则以简洁无大标识为佳。配饰的作用是收束视线，而不是制造噪音。</p>
+            <a class="more" href="#routine">查看日常节奏建议 →</a>
+          </article>
+        </div>
+        <div class="side-list">
+          <article class="small-card">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=300&q=80" alt="男ton志合作的线下型格买手店空间" loading="lazy">
+            <div>
+              <h4>线下门店体验日</h4>
+              <p>男ton志在上海、成都与深圳的门店提供免费版型咨询，可预约试穿当季核心单品。</p>
+            </div>
+          </article>
+          <article class="small-card">
+            <img src="https://images.unsplash.com/photo-1533561052604-c3beb6d55b8b?auto=format&fit=crop&w=300&q=80" alt="男ton志社群成员参加城市徒步与体态训练活动" loading="lazy">
+            <div>
+              <h4>城市徒步与体态训练</h4>
+              <p>每月一场的城市漫游，边走边聊衣橱管理与体态习惯，把方法变成行动。</p>
+            </div>
+          </article>
+          <article class="small-card">
+            <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=300&q=80" alt="男ton志男士衣橱整理服务的收纳陈列" loading="lazy">
+            <div>
+              <h4>衣橱整理咨询服务</h4>
+              <p>由男ton志造型师梳理现有单品，给出保留、修补与补充的优先级清单。</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-inline:auto">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faq-title">关于男ton志，你可能想问</h2>
+        <p>整理了几个高频问题，涵盖穿搭入门、护肤顺序与社群参与方式。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>男ton志适合完全没有穿搭基础的男生吗？</summary>
+          <p>适合。男ton志的专题都从基础单品讲起，例如白T的克重、直筒裤的裤长与外套的肩线。读完一个专题，你就能按清单完成第一套可穿的造型，不需要任何时尚背景。</p>
+        </details>
+        <details>
+          <summary>男士护肤需要几步才能见效？</summary>
+          <p>男ton志建议从三步开始：温和洁面、保湿乳、白天防晒。连续使用一个月后再根据肤质增加控油或修护产品。步骤越少越容易坚持，也越不容易出错。</p>
+        </details>
+        <details>
+          <summary>预算有限时，应该先买外套还是鞋？</summary>
+          <p>先买外套。外套决定整体轮廓与季节适配度，一件剪裁得体的深色外套能覆盖大部分场合。鞋子可以选一双干净的帆布鞋过渡，之后再补充皮鞋。</p>
+        </details>
+        <details>
+          <summary>男ton志的线下活动怎么报名？</summary>
+          <p>在页面底部提交邮箱即可收到活动通知，或关注男ton志社交账号查看每月的城市漫游与体验日安排。名额有限，建议提前一周预约。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <p class="eyebrow" style="color:#f3c9a4;font-weight:700;font-size:.82rem;letter-spacing:.18em;margin:0 0 .4rem">Join Us</p>
+          <h2 id="join-title">加入男ton志社群，获取每周型格简报</h2>
+          <p>每周一封邮件：一件值得 invest 的单品、一个可执行的搭配练习、一次线下活动预告。我们不发广告，也不刷屏。</p>
+        </div>
+        <form class="cta-form" id="joinForm" novalidate>
+          <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+          <input id="emailInput" type="email" placeholder="输入你的邮箱地址" required>
+          <button type="submit">订阅男ton志简报</button>
+          <p class="form-note" id="formNote">提交即表示同意接收男ton志的型格资讯，可随时退订。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <span class="footer-logo">男ton志</span>
+        <p class="footer-desc">男ton志，专注男士型格穿搭、护肤与生活方式的内容品牌，让风格成为可学习的日常。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#styles">男士穿搭指南</a></li>
+          <li><a href="#routine">日常节奏建议</a></li>
+          <li><a href="#articles">观点专栏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>品牌</h4>
+        <ul>
+          <li><a href="#about">关于男ton志</a></li>
+          <li><a href="#join">加入社群</a></li>
+          <li><a href="#styles">线下门店</a></li>
+          <li><a href="#articles">合作与内容共创</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>编辑合作：editor@nantonzhi.example</li>
+          <li>门店咨询：store@nantonzhi.example</li>
+          <li>上海 · 成都 · 深圳</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 男ton志 保留所有权利</span>
+      <span>男士穿搭 · 男士护肤 · 型格生活方式</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">已复制专题链接</h3>
+    <p id="modalBody">链接已复制到剪贴板，可分享给朋友一起参考男ton志的穿搭建议。</p>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="modalOk" type="button">好的</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      mainNav.querySelectorAll('a').forEach(function(x){x.classList.remove('is-active');});
+      a.classList.add('is-active');
+    });
+  });
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = card.textContent.toLowerCase() + ' ' + cat.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okText = !q || text.indexOf(q) !== -1;
+      var show = okCat && okText;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyHint.hidden = visible !== 0;
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-on'); });
+      chip.classList.add('is-on');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+
+  document.getElementById('cardGrid').addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(likeBtn){
+      var num = likeBtn.querySelector('.like-num');
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(num.textContent, 10);
+      num.textContent = liked ? n + 1 : n - 1;
+      likeBtn.setAttribute('aria-label', liked ? '取消点赞' : '点赞');
+      showToast(liked ? '已点赞，感谢支持男ton志' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.copy-link');
+    if(copyBtn){
+      var title = copyBtn.getAttribute('data-title') || '男ton志专题';
+      var url = location.origin + location.pathname + '#styles';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制'); }).catch(function(){ showToast('已复制专题链接'); });
+      } else {
+        showToast('链接已复制：' + title);
+      }
+      return;
+    }
+  });
+
+  var modal = document.getElementById('modal');
+  function closeModal(){ modal.classList.remove('open'); }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  document.getElementById('modalOk').addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){ if(e.target === modal) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  var joinForm = document.getElementById('joinForm');
+  var emailInput = document.getElementById('emailInput');
+  var formNote = document.getElementById('formNote');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var val = emailInput.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formNote.textContent = '请输入正确的邮箱地址，例如 name@example.com';
+      formNote.style.color = '#ffd7bd';
+      emailInput.focus();
+      return;
+    }
+    formNote.textContent = '订阅成功，下一封男ton志简报将发送到 ' + val;
+    formNote.style.color = '#c9f0e6';
+    emailInput.value = '';
+    showToast('订阅成功，欢迎加入男ton志社群');
+  });
+
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "男ton志",
+  "url": "https://www.nantonzhi.example/",
+  "description": "男ton志是面向都市男性的型格生活方式品牌，提供男士穿搭指南、护肤建议、健身节奏与配饰搭配。",
+  "slogan": "让风格成为可学习的日常",
+  "areaServed": "中国",
+  "foundingDate": "2019-05-01",
+  "sameAs": [
+    "https://www.weibo.example/nantonzhi",
+    "https://www.xiaohongshu.example/nantonzhi"
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "editor@nantonzhi.example",
+    "contactType": "customer service",
+    "availableLanguage": "zh-CN"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "男ton志",
+  "url": "https://www.nantonzhi.example/",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.nantonzhi.example/#styles?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+        </html>
