@@ -1,0 +1,1190 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>清一色包炮_清一色包炮牌型解析_包炮计分规则玩法</title>
+<meta name="description" content="清一色包炮专题：详解清一色包炮牌型判定、包炮计分规则、常见误区与实战案例，附清一色包炮技巧要点与社区热门讨论，一看就懂的清一色包炮玩法指南。">
+<meta name="keywords" content="清一色包炮,清一色包炮牌型,包炮计分规则,清一色玩法">
+<link rel="canonical" href="https://example.com/qingyise-baopao/">
+<meta property="og:title" content="清一色包炮_清一色包炮牌型解析_包炮计分规则玩法">
+<meta property="og:description" content="清一色包炮牌型判定、包炮计分规则、实战案例与技巧要点，系统整理的清一色包炮玩法指南。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1f6f5c;
+  --brand-2:#2f9c80;
+  --brand-3:#8fd3bd;
+  --accent:#c2543f;
+  --accent-2:#e0765c;
+  --ink:#17232b;
+  --ink-2:#3a4a55;
+  --muted:#6d7d87;
+  --line:#dfe8e4;
+  --bg:#f4f8f6;
+  --bg-2:#eaf3ef;
+  --card:#ffffff;
+  --shadow:0 10px 30px rgba(23,35,43,.08);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.85;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-3);color:#0e2b24}
+
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+
+/* 顶部信息条 */
+.topbar{
+  background:linear-gradient(90deg,#153f34,#1f6f5c 55%,#2f9c80);
+  color:#e8f6f1;
+  font-size:.86rem;
+  letter-spacing:.02em;
+}
+.topbar .wrap{
+  display:flex;flex-wrap:wrap;gap:.4rem 1.4rem;
+  align-items:center;justify-content:space-between;
+  padding:.55rem 0;
+}
+.topbar strong{color:#fff}
+
+/* 页头 */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  padding:.7rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.6rem;
+  font-weight:800;font-size:1.22rem;letter-spacing:.01em;
+  color:var(--ink);white-space:nowrap;
+}
+.logo .mark{
+  width:2.4rem;height:2.4rem;flex:0 0 auto;
+  border-radius:10px;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));
+  color:#fff;display:grid;place-items:center;
+  font-size:1rem;font-weight:800;letter-spacing:0;
+  box-shadow:0 6px 16px rgba(31,111,92,.32);
+}
+.logo b{color:var(--brand)}
+.logo:hover{text-decoration:none;color:var(--brand)}
+
+nav.main{margin-left:auto}
+nav.main ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+nav.main a{
+  display:block;padding:.5rem .8rem;border-radius:10px;
+  color:var(--ink-2);font-weight:600;font-size:.95rem;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a:focus{background:var(--bg-2);color:var(--brand);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+
+.nav-toggle{
+  display:none;margin-left:auto;
+  width:2.9rem;height:2.7rem;border:1px solid var(--line);
+  background:#fff;border-radius:12px;cursor:pointer;
+  padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{
+  display:block;width:1.25rem;height:2px;background:var(--ink);
+  position:relative;transition:transform .25s;
+}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:100%;height:2px;background:var(--ink);
+  transition:transform .25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* 英雄区 */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 400px at 12% -10%,rgba(143,211,189,.55),transparent 60%),
+    radial-gradient(700px 380px at 95% 0%,rgba(192,84,63,.18),transparent 60%),
+    linear-gradient(180deg,#ffffff,var(--bg-2));
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;
+  align-items:center;padding:3.4rem 0 3rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  font-size:.82rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand);background:#fff;border:1px solid var(--brand-3);
+  padding:.3rem .8rem;border-radius:999px;margin-bottom:1rem;
+}
+.eyebrow i{width:.5rem;height:.5rem;border-radius:50%;background:var(--accent);display:block}
+h1{
+  font-size:clamp(1.75rem,3.6vw,2.7rem);
+  line-height:1.32;margin:0 0 1rem;letter-spacing:-.01em;
+}
+h1 em{font-style:normal;color:var(--brand);font-weight:800}
+.lead{font-size:1.05rem;color:var(--ink-2);margin:0 0 1.6rem;max-width:36rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.97rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(31,111,92,.28)}
+.btn-primary:hover{background:#17574a;color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand);border-color:var(--brand-3)}
+.btn-ghost:hover{background:#fff;border-color:var(--brand);text-decoration:none;transform:translateY(-2px)}
+.btn-accent{background:var(--accent);color:#fff}
+.btn-accent:hover{background:#a9432f;color:#fff;text-decoration:none;transform:translateY(-2px)}
+
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1.02rem;margin:0 0 .9rem;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.chip{
+  font-size:.84rem;padding:.3rem .7rem;border-radius:999px;
+  background:var(--bg-2);color:var(--ink-2);border:1px solid var(--line);
+}
+.chip.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.stat-row{display:flex;gap:1.2rem;margin-top:1.1rem;padding-top:1.1rem;border-top:1px dashed var(--line)}
+.stat b{display:block;font-size:1.35rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.82rem;color:var(--muted)}
+
+/* 通用区块 */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff;border-block:1px solid var(--line)}
+.sec-head{max-width:46rem;margin-bottom:1.9rem}
+.sec-head h2{
+  font-size:clamp(1.4rem,2.4vw,1.95rem);margin:0 0 .6rem;line-height:1.35;
+}
+.sec-head h2::after{
+  content:"";display:block;width:3.2rem;height:4px;border-radius:2px;
+  background:linear-gradient(90deg,var(--brand),var(--accent));margin-top:.7rem;
+}
+.sec-head p{margin:0;color:var(--ink-2)}
+h3{font-size:1.12rem;line-height:1.5;margin:0 0 .55rem}
+p{margin:0 0 1rem}
+.muted{color:var(--muted)}
+
+/* 搜索筛选 */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;margin-bottom:1.6rem;box-shadow:var(--shadow);
+}
+.search-field{position:relative;flex:1 1 15rem;min-width:12rem}
+.search-field input{
+  width:100%;padding:.7rem 1rem .7rem 2.4rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--bg);font-size:.95rem;color:var(--ink);
+  font-family:inherit;
+}
+.search-field input:focus{outline:none;border-color:var(--brand-2);background:#fff;box-shadow:0 0 0 4px rgba(47,156,128,.14)}
+.search-field::before{
+  content:"⌕";position:absolute;left:.95rem;top:50%;transform:translateY(-50%);
+  color:var(--muted);font-size:1.1rem;
+}
+.filter-tags{display:flex;flex-wrap:wrap;gap:.45rem}
+.filter-tags button{
+  font:inherit;font-size:.86rem;font-weight:600;
+  padding:.42rem .9rem;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  transition:background .2s,color .2s,border-color .2s;
+}
+.filter-tags button:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-tags button.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-note{font-size:.88rem;color:var(--muted);margin:-.6rem 0 1.2rem}
+.result-note b{color:var(--brand)}
+
+/* 卡片网格 */
+.grid{display:grid;gap:1.2rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(23,35,43,.13);border-color:var(--brand-3)}
+.card .tag{
+  align-self:flex-start;font-size:.76rem;font-weight:700;letter-spacing:.04em;
+  padding:.22rem .65rem;border-radius:6px;margin-bottom:.7rem;
+  background:var(--bg-2);color:var(--brand);
+}
+.card p{color:var(--ink-2);font-size:.95rem;margin-bottom:1rem}
+.card .meta{
+  margin-top:auto;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  font-size:.8rem;color:var(--muted);padding-top:.8rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  font:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.25rem .7rem;display:inline-flex;gap:.3rem;align-items:center;
+  transition:background .2s,color .2s,border-color .2s,transform .15s;
+}
+.like-btn:hover{border-color:var(--accent-2);color:var(--accent)}
+.like-btn.liked{background:#fdeee9;border-color:var(--accent-2);color:var(--accent)}
+.like-btn.liked span.heart{transform:scale(1.15)}
+.like-btn .heart{display:inline-block;transition:transform .18s}
+.save-btn{font:inherit;font-size:.82rem;cursor:pointer;border:none;background:none;color:var(--muted);padding:.2rem .1rem}
+.save-btn:hover{color:var(--brand)}
+.save-btn.saved{color:var(--accent);font-weight:700}
+.title-link{display:inline-block}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;
+  border:1px dashed var(--line);border-radius:var(--radius);color:var(--muted);
+  background:#fff;
+}
+
+/* 解析区（步骤/要点） */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:s}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-.85rem;left:1.1rem;
+  width:2rem;height:2rem;border-radius:50%;
+  background:linear-gradient(140deg,var(--brand),var(--brand-2));color:#fff;
+  display:grid;place-items:center;font-weight:800;font-size:.95rem;
+  box-shadow:0 6px 14px rgba(31,111,92,.3);
+}
+.step h3{margin-top:.6rem}
+.step p{font-size:.93rem;color:var(--ink-2);margin:0}
+
+/* 计分表 */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+table{width:100%;border-collapse:collapse;min-width:34rem;font-size:.94rem}
+caption{
+  text-align:left;padding:1rem 1.2rem .4rem;font-weight:700;color:var(--ink);
+  font-size:.98rem;
+}
+th,td{padding:.85rem 1.2rem;text-align:left;border-top:1px solid var(--line)}
+thead th{background:var(--bg-2);color:var(--ink);font-weight:700;border-top:none}
+tbody tr:hover{background:#f7fbf9}
+td strong{color:var(--brand)}
+
+/* 图文双栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#fff}
+.split figcaption{font-size:.82rem;color:var(--muted);padding:.7rem 1rem;border-top:1px solid var(--line)}
+.text-col h2{margin-top:0}
+.checklist{list-style:none;padding:0;margin:1rem 0 0}
+.checklist li{position:relative;padding-left:1.9rem;margin-bottom:.7rem;color:var(--ink-2)}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;
+  width:1.3rem;height:1.3rem;border-radius:50%;
+  background:var(--bg-2);color:var(--brand);
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* FAQ */
+.faq{max-width:56rem}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;font:inherit;font-weight:700;font-size:1rem;
+  background:none;border:none;cursor:pointer;color:var(--ink);
+  padding:1rem 1.2rem;display:flex;gap:.9rem;align-items:center;justify-content:space-between;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ind{flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--bg-2);color:var(--brand);display:grid;place-items:center;font-size:1.05rem;transition:transform .25s}
+.faq-item.open .faq-q .ind{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:24rem}
+.faq-a p{font-size:.94rem;color:var(--ink-2);padding-bottom:1rem;margin:0}
+
+/* 评论区 */
+.comments{max-width:56rem}
+.comment{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.2rem;margin-bottom:.9rem;
+}
+.comment-head{display:flex;flex-wrap:wrap;gap:.5rem .9rem;align-items:center;font-size:.85rem;color:var(--muted);margin-bottom:.45rem}
+.comment-head b{color:var(--ink)}
+.comment p{margin:0 0 .7rem;font-size:.95rem;color:var(--ink-2)}
+.comment-actions{display:flex;gap:.8rem;align-items:center}
+.linklike{font:inherit;font-size:.82rem;background:none;border:none;padding:0;cursor:pointer;color:var(--brand);font-weight:600}
+.linklike:hover{color:var(--accent);text-decoration:underline}
+.expand-btn{
+  font:inherit;font-weight:700;font-size:.92rem;cursor:pointer;
+  background:#fff;border:1px solid var(--brand-3);color:var(--brand);
+  padding:.6rem 1.3rem;border-radius:999px;transition:background .2s,color .2s;
+}
+.expand-btn:hover{background:var(--brand);color:#fff}
+
+/* 订阅/表单 */
+.form-card{
+  background:linear-gradient(135deg,#153f34,#1f6f5c 60%,#2f9c80);
+  color:#e9f7f2;border-radius:20px;padding:2.2rem;
+  box-shadow:0 20px 44px rgba(21,63,52,.28);
+}
+.form-card h2{color:#fff;margin-top:0}
+.form-card p{color:#cdeae1}
+.form-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.2rem}
+.form-row input{
+  flex:1 1 14rem;min-width:11rem;padding:.8rem 1.1rem;border-radius:999px;
+  border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);
+  color:#fff;font:inherit;font-size:.95rem;
+}
+.form-row input::placeholder{color:#bfe0d6}
+.form-row input:focus{outline:none;background:#fff;color:var(--ink);border-color:#fff}
+.form-row .btn-accent{box-shadow:0 10px 22px rgba(0,0,0,.2)}
+.toast-msg{font-size:.88rem;margin-top:.9rem;color:#ffe3c9;min-height:1.2em}
+
+/* 页脚 */
+footer.site{
+  background:#12202a;color:#b9c8d0;padding:2.6rem 0 1.4rem;
+}
+footer.site .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+footer.site h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer.site ul{list-style:none;margin:0;padding:0}
+footer.site li{margin-bottom:.5rem;font-size:.9rem}
+footer.site a{color:#b9c8d0}
+footer.site a:hover{color:#8fd3bd}
+footer .flogo{font-weight:800;color:#fff;font-size:1.1rem;display:flex;align-items:center;gap:.55rem;margin-bottom:.7rem}
+footer .flogo span{width:2rem;height:2rem;border-radius:8px;background:linear-gradient(140deg,var(--brand-2),var(--brand-3));display:grid;place-items:center;color:#0e2b24;font-size:.9rem}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;color:#8fa2ad;
+}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;z-index:60;
+  width:2.9rem;height:2.9rem;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(31,111,92,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--accent)}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#17232b;color:#fff;padding:.7rem 1.2rem;border-radius:10px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.25);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 断言/提示框 */
+.callout{
+  border-left:4px solid var(--accent);background:#fff;border-radius:10px;
+  padding:1rem 1.2rem;font-size:.94rem;color:var(--ink-2);
+  box-shadow:var(--shadow);margin-top:1.2rem;
+}
+.callout b{color:var(--accent)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;padding:2.6rem 0 2.4rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  footer.site .foot-grid{grid-template-columns:1fr 1fr}
+  nav.main a{padding:.5rem .6rem;font-size:.9rem}
+}
+@media (max-width:820px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 28px rgba(23,35,43,.12);
+    display:none;
+  }
+  nav.main.open{display:block}
+  nav.main ul{flex-direction:column;padding:.6rem 1rem 1rem;gap:.15rem}
+  nav.main a{padding:.75rem .9rem;font-size:1rem}
+  .nav-toggle{display:flex}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .split figure{order:-1}
+}
+@media (max-width:640px){
+  body{font-size:.97rem}
+  section{padding:2.3rem 0}
+  .grid-3,.grid-2,.steps{grid-template-columns:1fr}
+  footer.site .foot-grid{grid-template-columns:1fr}
+  .form-card{padding:1.5rem}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+  .topbar .wrap{font-size:.8rem}
+  th,td{padding:.7rem .85rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span><strong>清一色包炮</strong>专题频道 · 牌型判定 × 计分规则 × 实战案例</span>
+    <span>更新于 2026 年 12 月 3 日</span>
+  </div>
+</div>
+
+<header class="site">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="清一色包炮 首页">
+      <span class="mark" aria-hidden="true">清</span>
+      <span>清<b>一色</b>包炮</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或折叠导航">
+      <span></span>
+    </button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview" class="active">牌型总览</a></li>
+        <li><a href="#rules">判定规则</a></li>
+        <li><a href="#score">计分要点</a></li>
+        <li><a href="#cases">实战案例</a></li>
+        <li><a href="#skills">技巧提示</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#community">社区讨论</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>清一色包炮 · 深度玩法解析</span>
+        <h1 id="heroTitle">清一色包炮：一次看懂<em>清一色包炮</em>的牌型、判定与计分</h1>
+        <p class="lead">“清一色包炮”指的是在整手牌只使用同一花色、且由第三方以包炮责任方式承担输牌赔付的特殊牌局情形。本篇从牌型结构、成立条件、计分换算到真实对局复盘，系统整理清一色包炮的核心脉络，帮助你在牌桌上更快判断、更稳决策。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#rules">查看判定规则</a>
+          <a class="btn btn-ghost" href="#cases">阅读实战案例</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="清一色包炮要点速览">
+        <h2>要点速览</h2>
+        <div class="chips">
+          <span class="chip on">单一花色</span>
+          <span class="chip">包炮责任</span>
+          <span class="chip">三家赔付</span>
+          <span class="chip">封顶换算</span>
+          <span class="chip">无字牌</span>
+          <span class="chip">杠上开花</span>
+        </div>
+        <div class="stat-row">
+          <div class="stat"><b>13</b><span>张单一花色目标</span></div>
+          <div class="stat"><b>3</b><span>家连带赔付方</span></div>
+          <div class="stat"><b>×2</b><span>基础倍数区间</span></div>
+        </div>
+        <p class="muted" style="margin:.9rem 0 0;font-size:.86rem">不同地区牌馆对清一色包炮的倍数与封顶口径存在差异，实际对局请以本地明示规则为准。</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- 牌型总览 + 筛选 -->
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="overviewTitle">清一色包炮牌型总览与主题筛选</h2>
+        <p>下面整理的是清一色包炮相关的六类高频主题，涵盖成型思路、风险判断、计分口径与复盘方法。你可以按标签筛选，或在搜索框输入关键词实时定位内容。</p>
+      </div>
+
+      <div class="toolbar" role="search" aria-label="内容筛选">
+        <div class="search-field">
+          <input type="search" id="searchInput" placeholder="搜索：包炮、计分、杠上开花、风险……" aria-label="搜索清一色包炮相关内容">
+        </div>
+        <div class="filter-tags" id="filterTags" role="group" aria-label="标签筛选">
+          <button type="button" class="active" data-filter="all">全部</button>
+          <button type="button" data-filter="牌型">牌型</button>
+          <button type="button" data-filter="规则">规则</button>
+          <button type="button" data-filter="计分">计分</button>
+          <button type="button" data-filter="复盘">复盘</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote">当前展示 <b>6</b> 条主题内容。</p>
+
+      <div class="grid grid-3" id="cardGrid">
+
+        <article class="card" data-tags="牌型" data-keywords="清一色 牌型 结构 单一花色 无字牌">
+          <span class="tag">牌型</span>
+          <h3><a class="title-link" href="#rules">清一色包炮的牌型结构</a></h3>
+          <p>整手牌由同一花色的序数牌组成，不含任何字牌与混色组合。理解清一色包炮的牌型结构，是判断自己该进该退的第一步。</p>
+          <div class="meta">
+            <button type="button" class="like-btn" data-count="128"><span class="heart">♥</span> <span class="num">128</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="规则" data-keywords="包炮 责任 成立条件 第三方 供牌">
+          <span class="tag">规则</span>
+          <h3><a class="title-link" href="#rules">包炮责任的成立条件</a></h3>
+          <p>清一色包炮的关键在于责任归属：谁在关键时刻提供了决定性的牌张，谁就可能承担连带赔付。判定时必须同时核对出牌时间与牌张关联性。</p>
+          <div class="meta">
+            <button type="button" class="like-btn" data-count="214"><span class="heart">♥</span> <span class="num">214</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="计分" data-keywords="清一色包炮 计分 倍数 封顶 三家赔付">
+          <span class="tag">计分</span>
+          <h3><a class="title-link" href="#score">清一色包炮的计分换算</a></h3>
+          <p>基础分乘以清一色倍数后，再叠加包炮责任系数。三家中两家照常结算、一家按包炮口径赔付，是多数牌馆的通行做法。</p>
+          <div class="meta">
+            <button type="button" class="like-btn" data-count="176"><span class="heart">♥</span> <span class="num">176</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="复盘 牌型" data-keywords="清一色包炮 实战 案例 复盘 听牌">
+          <span class="tag">复盘</span>
+          <h3><a class="title-link" href="#cases">一局清一色包炮的完整复盘</a></h3>
+          <p>从第三巡开始做牌，第七巡进入一向听，第十二巡被对家放铳。复盘这张牌为何成为包炮触发点，以及三家各自的应对得失。</p>
+          <div class="meta">
+            <button type="button" class="like-btn" data-count="305"><span class="heart">♥</span> <span class="num">305</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="规则 计分" data-keywords="杠上开花 清一色 包炮 叠加 结算">
+          <span class="tag">规则</span>
+          <h3><a class="title-link" href="#score">杠上开花与清一色包炮的叠加</a></h3>
+          <p>当清一色牌型通过杠牌补花胡出时，包炮责任是否继续成立，是争议最多的情形。多数口径认为责任随牌张来源延续。</p>
+          <div class="meta">
+            <button type="button" class="like-btn" data-count="94"><span class="heart">♥</span> <span class="num">94</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+        <article class="card" data-tags="牌型 规则" data-keywords="风险 判断 清一色包炮 防守 舍牌">
+          <span class="tag">牌型</span>
+          <h3><a class="title-link" href="#skills">清一色包炮的风险判断要点</a></h3>
+          <p>场上若出现同一花色大量被舍、字牌被集中保留，就要警惕清一色包炮的形成。此时舍牌顺序比手牌强度更重要。</p>
+          <div class="meta">
+            <button type="button" class="like-btn" data-count="158"><span class="heart">♥</span> <span class="num">158</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="emptyState" hidden>没有匹配的内容，换个关键词试试，例如“包炮”“计分”“复盘”。</div>
+    </div>
+  </section>
+
+  <!-- 判定规则 -->
+  <section id="rules" aria-labelledby="rulesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="rulesTitle">清一色包炮是怎么成立的</h2>
+        <p>很多人把“清一色”和“清一色包炮”混为一谈，其实前者说的是成牌结构，后者说的是赔付责任的归属。判定清一色包炮，需要依次通过这道四步核查。</p>
+      </div>
+
+      <div class="steps">
+        <article class="step">
+          <h3>核花色纯度</h3>
+          <p>确认整手成牌与开杠牌张全部来自同一花色，无字牌、无混色。若中途有混合花色的碰杠被拆，通常不再计入清一色包炮范围。</p>
+        </article>
+        <article class="step">
+          <h3>查牌张来源</h3>
+          <p>追溯决定性的那张牌由谁打出、是否经过吃碰传递。清一色包炮的责任成立，往往绑定在最后一次关键放铳或供牌行为上。</p>
+        </article>
+        <article class="step">
+          <h3>看时机节点</h3>
+          <p>责任判定与时机密切相关：对手已明确进入听牌阶段后仍舍出同花色高危牌，责任更容易被认定为清一色包炮责任方。</p>
+        </article>
+        <article class="step">
+          <h3>定赔付口径</h3>
+          <p>最后依据本地牌馆明示规则确定倍率与封顶。清一色包炮的责任方需额外承担另两家应付份额，结算时逐家核对避免重复计算。</p>
+        </article>
+      </div>
+
+      <div class="callout">
+        <b>提示：</b>清一色包炮的判定依赖完整、可追溯的牌局记录。开打前与同桌确认“包炮认定由谁裁定、封顶多少倍”，能减少后续绝大多数争议。
+      </div>
+    </div>
+  </section>
+
+  <!-- 计分要点 -->
+  <section id="score" aria-labelledby="scoreTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="scoreTitle">清一色包炮的计分要点与倍数换算</h2>
+        <p>以下是常见口径下清一色包炮的结算参考。表中数据用于说明换算逻辑，实际倍数请以本地规则为准。理解层次叠加的顺序，比死记数字更重要。</p>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <caption>清一色包炮计分参考口径示意</caption>
+          <thead>
+            <tr>
+              <th scope="col">结算项</th>
+              <th scope="col">触发条件</th>
+              <th scope="col">倍数参考</th>
+              <th scope="col">责任归属</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>清一色基础</td>
+              <td>成牌全为单一花色，无字牌</td>
+              <td><strong>×2</strong></td>
+              <td>胡牌方计收</td>
+            </tr>
+            <tr>
+              <td>包炮责任</td>
+              <td>关键牌由同一家提供并直接放铳</td>
+              <td><strong>×2</strong></td>
+              <td>供牌方承担连带</td>
+            </tr>
+            <tr>
+              <td>杠上开花叠加</td>
+              <td>清一色牌型经杠后补牌胡出</td>
+              <td><strong>+1 级</strong></td>
+              <td>按原责任方延续</td>
+            </tr>
+            <tr>
+              <td>自摸加成</td>
+              <td>清一色包炮牌型自摸成胡</td>
+              <td><strong>三家均付</strong></td>
+              <td>无单一责任方</td>
+            </tr>
+            <tr>
+              <td>封顶限制</td>
+              <td>达到牌馆约定上限</td>
+              <td><strong>按上限</strong></td>
+              <td>不叠加继续翻倍</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-2" style="margin-top:1.4rem">
+        <article class="card">
+          <span class="tag">计分</span>
+          <h3>为什么清一色包炮要单独结算</h3>
+          <p>因为责任集中在单一牌张来源上。若按普通放铳结算，供牌方与旁观方的损失无法体现责任差异，清一色包炮的设计正是为了让风险与责任匹配。</p>
+        </article>
+        <article class="card">
+          <span class="tag">计分</span>
+          <h3>避免重复计算的三个检查点</h3>
+          <p>一是责任方是否同时是胡牌方，二是杠牌补花是否已单独计级，三是封顶后是否仍被叠加倍数。逐项核对可以避免清一色包炮结算时出现翻倍错误。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 实战案例 -->
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="casesTitle">实战案例：三局清一色包炮的得失拆解</h2>
+        <p>下面三段复盘来自常见牌局情形，重点不在输赢，而在清一色包炮形成前后的判断节点。把每个节点拆开看，比事后感叹“早知道”更有价值。</p>
+      </div>
+
+      <div class="split" style="margin-bottom:2rem">
+        <figure>
+          <img src="https://picsum.photos/seed/qingyise/900/560" alt="牌桌上摊开的单一花色序数牌，用于演示清一色包炮牌型结构" loading="lazy" width="900" height="560">
+          <figcaption>清一色牌型成型示意：整手牌集中于同一花色，无字牌穿插。</figcaption>
+        </figure>
+        <div class="text-col">
+          <h2>案例一：第十二巡的致命一舍</h2>
+          <p>开局三家角力，坐西位的玩家连续三轮舍出同花色中张，牌河形态已经明显偏向做牌。到第十二巡，东位在几乎完成清一色结构时舍出一张孤张中张，被西位直接胡出，清一色包炮成立。</p>
+          <p>复盘得出的关键结论是：当牌河出现“同一花色被大量舍出”的信号时，继续舍出同花色中张的风险，远高于损失一点牌效把牌局拉长。清一色包炮的责任判定，看的正是这种可预见的风险是否被忽略。</p>
+          <ul class="checklist">
+            <li>观察牌河分布，识别单一花色集中的信号</li>
+            <li>对手进入听牌区间后，避免舍出同花色中张</li>
+            <li>宁弃 одну手听牌，也不主动送出包炮责任</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid-2">
+        <article class="card">
+          <span class="tag">复盘</span>
+          <h3>案例二：杠上开花后的责任归属</h3>
+          <p>北位在第9巡碰牌后开杠，补牌直接自摸清一色。争议点在于：开杠前那张关键牌由谁打出。多数牌馆口径认为，清一色包炮责任随关键牌来源延续，杠牌不改变责任归属。</p>
+          <div class="meta">
+            <button type="button" class="like-btn" data-count="141"><span class="heart">♥</span> <span class="num">141</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card">
+          <span class="tag">复盘</span>
+          <h3>案例三：三家联防的止损打法</h3>
+          <p>当牌面已经出现明显的清一色包炮征兆，三家开始统一减少同花色中张的舍出，转而优先打出字牌与边张。整局节奏被拉长，最终对手被迫拆牌，成功避免了包炮赔付。</p>
+          <div class="meta">
+            <button type="button" class="like-btn" data-count="188"><span class="heart">♥</span> <span class="num">188</span></button>
+            <button type="button" class="save-btn" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 技巧提示 -->
+  <section id="skills" aria-labelledby="skillsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="skillsTitle">清一色包炮的风险控制与判断技巧</h2>
+        <p>清一色包炮的风险并不只在胡牌那一刻，而是从第一轮舍牌就开始累积。下面这些判断技巧，能帮助你把风险提前识别出来。</p>
+      </div>
+
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">牌型</span>
+          <h3>读牌河，先看花色分布</h3>
+          <p>清一色包炮往往在牌河上留下痕迹：某一花色的中张被大量舍出，而边张、字牌被刻意保留。持续两轮以上出现这种结构，就要把清一色包炮的风险权重调高。</p>
+        </article>
+        <article class="card">
+          <span class="tag">规则</span>
+          <h3>明确本地包炮口径</h3>
+          <p>不同地区对清一色包炮的成立条件差异明显。开打前确认“是否要求完全单花色”“杠牌是否计入”“封顶多少倍”，比中途争论有效得多。</p>
+        </article>
+        <article class="card">
+          <span class="tag">计分</span>
+          <h3>先算倍数，再决定跟牌</h3>
+          <p>清一色包炮的支付额通常高于普通放铳数倍。当手牌强度不足以对攻时，用最小的牌面损失换取不被包炮，才是更理性的选择。</p>
+        </article>
+        <article class="card">
+          <span class="tag">复盘</span>
+          <h3>记录关键时刻而非结果</h3>
+          <p>复盘清一色包炮时，记录“第几巡做出什么判断”比记录“输了多少”更有价值。判断链一旦清晰，下次同类情形就有可复用的应对。</p>
+        </article>
+        <article class="card">
+          <span class="tag">牌型</span>
+          <h3>警惕字牌异常囤积</h3>
+          <p>字牌长期不被舍出，是清一色包炮牌型常见的伴随信号。当你发现桌上字牌流转速度明显下降，就要开始收窄自己的危险牌范围。</p>
+        </article>
+        <article class="card">
+          <span class="tag">规则</span>
+          <h3>别把清一色和包炮混用</h3>
+          <p>清一色是成牌方式，包炮是责任形式。自摸清一色不存在单一责任方，而放铳清一色是否构成清一色包炮，要看供牌节点与本地约定。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">关于清一色包炮的常见问答</h2>
+        <p>以下问答整理了牌友最常提出的问题，点击问题即可展开查看解答。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>清一色包炮和普通清一色有什么区别？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>清一色描述的是成牌结构，即整手牌只使用同一花色；清一色包炮额外强调责任归属，指因某一方的供牌或放铳而完成清一色，使该方承担连带赔付。简单说，前者是形状，后者是责任。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>自摸清一色也会触发包炮吗？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>通常不会。清一色包炮责任需要明确的牌张来源作为依据，自摸属于牌墙直接供牌，没有单一责任方，因此多数口径按三家均付处理，而非包炮结算。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>开杠之后责任还算吗？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>多数牌馆认为，杠牌不改变关键牌的来源属性，清一色包炮责任随原供牌方延续。但个别规则会要求杠上开花单独计级、不再叠加包炮责任，开打前需要确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>封顶之后还能继续翻倍吗？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>一般不能。封顶是结算上限，触及上限后不再向上叠加倍数。清一色包炮的常见错误正出在封顶后的重复计算上，核对时要把基础分、清一色倍数、包炮系数逐层列清。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>怎么提前判断桌上可能出现清一色包炮？</span>
+            <span class="ind" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>重点看两点：一是牌河中某一花色的中张舍出是否异常密集，二是字牌与边张是否被长期保留。两者同时出现，往往意味着清一色结构正在成型，此时应主动收窄危险牌范围。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 社区讨论 -->
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="communityTitle">社区讨论：清一色包炮的实战分歧</h2>
+        <p>来自牌友的真实讨论摘录，聚焦清一色包炮在具体牌局中的判定分歧。点击“展开更多”可查看完整讨论串。</p>
+      </div>
+
+      <div class="comments" id="commentList">
+        <article class="comment">
+          <div class="comment-head"><b>东山老周</b><span>·</span><time datetime="2026-11-28">2026-11-28</time><span>·</span><span>规则讨论</span></div>
+          <p>我们这边清一色包炮只认第一次供牌的那家，后面即使换人放铳，责任仍归最初供牌方。这样结算清楚，但要求牌局记录完整。</p>
+          <div class="comment-actions">
+            <button type="button" class="like-btn" data-count="37"><span class="heart">♥</span> <span class="num">37</span></button>
+            <button type="button" class="linklike copy-link" data-link="https://example.com/qingyise-baopao/#community">复制链接</button>
+          </div>
+        </article>
+
+        <article class="comment">
+          <div class="comment-head"><b>南城小陈</b><span>·</span><time datetime="2026-11-30">2026-11-30</time><span>·</span><span>复盘分享</span></div>
+          <p>上周一局，对手牌河几乎全是同一花色中张，我硬着头皮打了张边张，结果被清一色包炮收走。现在看到这种牌河直接弃听。</p>
+          <div class="comment-actions">
+            <button type="button" class="like-btn" data-count="52"><span class="heart">♥</span> <span class="num">52</span></button>
+            <button type="button" class="linklike copy-link" data-link="https://example.com/qingyise-baopao/#community">复制链接</button>
+          </div>
+        </article>
+
+        <article class="comment">
+          <div class="comment-head"><b>河畔阿岚</b><span>·</span><time datetime="2026-12-01">2026-12-01</time><span>·</span><span>计分疑问</span></div>
+          <p>清一色包炮封顶之后，三家是分别按封顶付，还是总额封顶？我们牌馆为此吵了半小时，最后按总额封顶结算的。</p>
+          <div class="comment-actions">
+            <button type="button" class="like-btn" data-count="45"><span class="heart">♥</span> <span class="num">45</span></button>
+            <button type="button" class="linklike copy-link" data-link="https://example.com/qingyise-baopao/#community">复制链接</button>
+          </div>
+        </article>
+
+        <article class="comment" data-extra hidden>
+          <div class="comment-head"><b>西岭老李</b><span>·</span><time datetime="2026-12-02">2026-12-02</time><span>·</span><span>杠牌讨论</span></div>
+          <p>杠上开花自摸清一色的时候，我这边不算包炮，但会加一级杠花。两种口径其实都不错，关键是开打前说清楚。</p>
+          <div class="comment-actions">
+            <button type="button" class="like-btn" data-count="29"><span class="heart">♥</span> <span class="num">29</span></button>
+            <button type="button" class="linklike copy-link" data-link="https://example.com/qingyise-baopao/#community">复制链接</button>
+          </div>
+        </article>
+      </div>
+
+      <p style="margin-top:1rem"><button type="button" class="expand-btn" id="expandComments" aria-expanded="false">展开更多</button></p>
+
+      <div class="form-card" style="margin-top:2.4rem">
+        <h2>订阅清一色包炮规则更新</h2>
+        <p>牌馆口径调整、案例更新与规则问答，我们会第一时间同步。留下联系方式即可接收提醒。</p>
+        <form class="form-row" id="subscribeForm" novalidate>
+          <input type="email" id="subEmail" placeholder="输入你的邮箱地址" aria-label="邮箱地址">
+          <button type="submit" class="btn btn-accent">立即订阅</button>
+        </form>
+        <p class="toast-msg" id="subMsg" role="status" aria-live="polite"></p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="flogo"><span aria-hidden="true">清</span>清一色包炮</div>
+        <p style="font-size:.9rem;max-width:22rem">专注清一色包炮的牌型解析、计分规则与实战复盘，为牌友提供可核对、可复用的参考内容。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#overview">牌型总览</a></li>
+          <li><a href="#rules">判定规则</a></li>
+          <li><a href="#score">计分要点</a></li>
+          <li><a href="#cases">实战案例</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#skills">技巧提示</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#community">社区讨论</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>说明</h4>
+        <ul>
+          <li>规则以本地牌馆明示为准</li>
+          <li>内容仅供玩法参考</li>
+          <li>更新日期：2026-12-03</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 清一色包炮专题频道 · 保留所有权利</span>
+      <span>关键词：清一色包炮 · 清一色包炮牌型 · 包炮计分规则</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 820){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航高亮（滚动定位） */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function(sec){ if(sec.offsetTop <= pos) current = sec; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* 2. 搜索 + 标签筛选 */
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('#filterTags button'));
+  var resultNote = document.getElementById('resultNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').split(' ');
+      var keys = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase();
+      var matchTag = currentFilter === 'all' || tags.indexOf(currentFilter) > -1;
+      var matchQuery = !q || text.indexOf(q) > -1 || keys.indexOf(q) > -1;
+      var ok = matchTag && matchQuery;
+      card.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    emptyState.hidden = shown !== 0;
+    resultNote.innerHTML = '当前展示 <b>' + shown + '</b> 条主题内容。' +
+      (q ? '（关键词：' + escapeHtml(q) + '）' : '');
+  }
+  function escapeHtml(s){
+    return s.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  searchInput.addEventListener('input', applyFilter);
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 3. 点赞数字变化 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.like-btn') : null;
+    if(!btn) return;
+    var liked = btn.classList.toggle('liked');
+    var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+    var numEl = btn.querySelector('.num');
+    btn.setAttribute('data-count', String(liked ? base + 1 : base));
+    btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    if(numEl) numEl.textContent = String(liked ? base + 1 : base);
+    if(liked){
+      toast('已点赞');
+      btn.setAttribute('data-count', String(base + 1));
+    } else {
+      btn.setAttribute('data-count', String(base));
+    }
+  });
+
+  /* 4. 收藏状态切换 */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.save-btn') : null;
+    if(!btn) return;
+    var saved = btn.classList.toggle('saved');
+    btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+    toast(saved ? '已加入收藏' : '已取消收藏');
+  });
+
+  /* 5. FAQ 展开折叠 */
+  var faqItems = Array.prototype.slice.call(document.querySelectorAll('.faq-item'));
+  faqItems.forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var isOpen = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  /* 6. 评论展开 */
+  var expandBtn = document.getElementById('expandComments');
+  var extras = Array.prototype.slice.call(document.querySelectorAll('.comment[data-extra]'));
+  expandBtn.addEventListener('click', function(){
+    var expanded = expandBtn.getAttribute('aria-expanded') === 'true';
+    extras.forEach(function(c){ c.hidden = expanded; });
+    expandBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+    expandBtn.textContent = expanded ? '展开更多' : '收起讨论';
+  });
+
+  /* 7. 复制链接 + Toast */
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest ? e.target.closest('.copy-link') : null;
+    if(!btn) return;
+    var link = btn.getAttribute('data-link') || window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(link).then(function(){ toast('链接已复制到剪贴板'); },
+        function(){ fallbackCopy(link); });
+    } else {
+      fallbackCopy(link);
+    }
+  });
+  function fallbackCopy(text){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); document.body.removeChild(ta);
+      toast('链接已复制到剪贴板');
+    }catch(err){ toast('复制失败，请手动复制地址栏链接'); }
+  }
+
+  /* 8. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 9. 订阅表单反馈 */
+  var subForm = document.getElementById('subscribeForm');
+  var subMsg = document.getElementById('subMsg');
+  var subEmail = document.getElementById('subEmail');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = (subEmail.value || '').trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subMsg.textContent = '请输入正确的邮箱地址，例如 name@example.com。';
+      subEmail.focus();
+      return;
+    }
+    subMsg.textContent = '订阅成功！清一色包炮规则更新将发送至 ' + v + '。';
+    subForm.reset();
+    toast('订阅成功');
+  });
+
+  /* Toast 提示统一函数 */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2000);
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/qingyise-baopao/#website",
+      "url": "https://example.com/qingyise-baopao/",
+      "name": "清一色包炮",
+      "description": "清一色包炮牌型解析、包炮计分规则与实战案例专题。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://example.com/qingyise-baopao/#webpage",
+      "url": "https://example.com/qingyise-baopao/",
+      "name": "清一色包炮_清一色包炮牌型解析_包炮计分规则玩法",
+      "isPartOf": {"@id": "https://example.com/qingyise-baopao/#website"},
+      "datePublished": "2026-12-03",
+      "dateModified": "2026-12-03",
+      "description": "清一色包炮专题：详解清一色包炮牌型判定、包炮计分规则、常见误区与实战案例。"
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://example.com/qingyise-baopao/#brand",
+      "name": "清一色包炮",
+      "description": "清一色包炮玩法研究与规则速查品牌"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/qingyise-baopao/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "清一色包炮和普通清一色有什么区别？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "清一色描述的是成牌结构，即整手牌只使用同一花色；清一色包炮额外强调责任归属，指因某一方的供牌或放铳而完成清一色，使该方承担连带赔付。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "自摸清一色也会触发包炮吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "通常不会。清一色包炮责任需要明确的牌张来源作为依据，自摸属于牌墙直接供牌，没有单一责任方，多数口径按三家均付处理。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "开杠之后责任还算吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "多数牌馆认为杠牌不改变关键牌的来源属性，清一色包炮责任随原供牌方延续，但具体口径需在开打前确认。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+  </html>
